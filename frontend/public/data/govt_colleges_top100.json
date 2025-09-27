@@ -1,0 +1,222 @@
+[
+  {
+    "id": "DU-HINDU",
+    "name": "Hindu College",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Arts & Science",
+    "nirf_rank": 1,
+    "type": "Government",
+    "established": 1899,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "DU-MIRANDA",
+    "name": "Miranda House",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Women's College",
+    "nirf_rank": 2,
+    "type": "Government",
+    "established": 1948,
+    "streams": ["Science", "Arts"]
+  },
+  {
+    "id": "DU-HANSRAJ",
+    "name": "Hans Raj College",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Arts & Science",
+    "nirf_rank": 3,
+    "type": "Government",
+    "established": 1948,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "DU-KIRORI",
+    "name": "Kirori Mal College",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Arts & Science",
+    "nirf_rank": 4,
+    "type": "Government",
+    "established": 1954,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "DU-STEPHENS",
+    "name": "St. Stephen's College",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Arts & Science",
+    "nirf_rank": 5,
+    "type": "Government",
+    "established": 1881,
+    "streams": ["Science", "Arts"]
+  },
+  {
+    "id": "DU-VENKATESWARA",
+    "name": "Sri Venkateswara College",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Arts & Science",
+    "nirf_rank": 6,
+    "type": "Government",
+    "established": 1961,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "DU-ARSD",
+    "name": "Atma Ram Sanatan Dharm College",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Arts & Science",
+    "nirf_rank": 7,
+    "type": "Government",
+    "established": 1959,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "DU-LSR",
+    "name": "Lady Shri Ram College for Women",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Women's College",
+    "nirf_rank": 8,
+    "type": "Government",
+    "established": 1956,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "DU-SRCC",
+    "name": "Shri Ram College of Commerce",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Commerce",
+    "nirf_rank": 9,
+    "type": "Government",
+    "established": 1926,
+    "streams": ["Commerce"]
+  },
+  {
+    "id": "DU-RAMJAS",
+    "name": "Ramjas College",
+    "city": "Delhi",
+    "state": "Delhi",
+    "category": "Arts & Science",
+    "nirf_rank": 10,
+    "type": "Government",
+    "established": 1917,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "FERGUSSON",
+    "name": "Fergusson College",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "category": "Arts & Science",
+    "nirf_rank": 15,
+    "type": "Government",
+    "established": 1885,
+    "streams": ["Science", "Arts"]
+  },
+  {
+    "id": "LOYOLA-CHENNAI",
+    "name": "Loyola College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "category": "Arts & Science",
+    "nirf_rank": 18,
+    "type": "Government",
+    "established": 1925,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "PRESIDENCY-CHENNAI",
+    "name": "Presidency College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "category": "Arts & Science",
+    "nirf_rank": 20,
+    "type": "Government",
+    "established": 1840,
+    "streams": ["Science", "Arts"]
+  },
+  {
+    "id": "MCC-CHENNAI",
+    "name": "Madras Christian College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "category": "Arts & Science",
+    "nirf_rank": 22,
+    "type": "Government",
+    "established": 1837,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "ST-JOSEPHS-TRICHY",
+    "name": "St. Joseph's College",
+    "city": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "category": "Arts & Science",
+    "nirf_rank": 25,
+    "type": "Government",
+    "established": 1844,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "RMVM-KOLKATA",
+    "name": "Ramakrishna Mission Vidyamandira",
+    "city": "Howrah",
+    "state": "West Bengal",
+    "category": "Arts & Science",
+    "nirf_rank": 28,
+    "type": "Government",
+    "established": 1941,
+    "streams": ["Science", "Arts"]
+  },
+  {
+    "id": "UC-TRIVANDRUM",
+    "name": "University College",
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "category": "Arts & Science",
+    "nirf_rank": 30,
+    "type": "Government",
+    "established": 1866,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "PSG-COIMBATORE",
+    "name": "PSG College of Arts and Science",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "category": "Arts & Science",
+    "nirf_rank": 35,
+    "type": "Government",
+    "established": 1951,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "STELLA-MARIS",
+    "name": "Stella Maris College",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "category": "Women's College",
+    "nirf_rank": 40,
+    "type": "Government",
+    "established": 1947,
+    "streams": ["Science", "Commerce", "Arts"]
+  },
+  {
+    "id": "GOVT-ARTS-COIMBATORE",
+    "name": "Government Arts College",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "category": "Arts",
+    "nirf_rank": 45,
+    "type": "Government",
+    "established": 1875,
+    "streams": ["Arts"]
+  }
+]
